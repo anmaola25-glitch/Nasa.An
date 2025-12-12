@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin — NASA • Transaksi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .admin-wrap{padding:2rem}
+    .tx-table{width:100%;border-collapse:collapse}
+    .tx-table th, .tx-table td{padding:.6rem;border-bottom:1px solid rgba(15,157,88,0.04);text-align:left}
+    .tx-actions{display:flex;gap:.4rem}
+    .small-muted{color:var(--muted);font-size:.9rem}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="NASA" class="logo">
+        <span class="brand-name">NASA</span>
+      </a>
+      <ul class="nav-list" style="margin-left:auto">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a id="logoutBtn" href="#" class="nav-link" style="display:none">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container admin-wrap">
+    <h1>Dashboard Admin — Transaksi</h1>
+    <p class="small-muted">Semua transaksi tersimpan lokal (localStorage). Untuk produksi, hubungkan ke backend.</p>
+
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem">
+        <div>
+          <button id="refreshBtn" class="btn btn-outline">Refresh</button>
+          <button id="clearAllBtn" class="btn btn-outline" title="Hapus semua transaksi">Hapus Semua</button>
+        </div>
+        <div>
+          <span id="txCount">0 transaksi</span>
+        </div>
+      </div>
+
+      <div id="txList" class="reveal">
+        <!-- transactions will be rendered here -->
+      </div>
+    </section>
+  </main>
+
+  <script src="js/auth.js" defer></script>
+  <script src="js/admin.js" defer></script>
+</body>
+</html>

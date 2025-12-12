@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login — NASA Admin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* small override for auth pages */
+    .auth-wrap{min-height:70vh;display:flex;align-items:center;justify-content:center;padding:2rem}
+    .auth-card{width:100%;max-width:420px;background:var(--card);padding:1.2rem;border-radius:12px;box-shadow:var(--shadow)}
+    .auth-card h2{margin-top:0}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="NASA" class="logo">
+        <span class="brand-name">NASA</span>
+      </a>
+      <ul class="nav-list" style="margin-left:auto">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="auth-wrap">
+      <div class="auth-card">
+        <h2>Admin Login</h2>
+        <p>Masuk untuk memantau transaksi. (Demo account)</p>
+        <form id="loginForm">
+          <label>
+            <span>Username</span>
+            <input type="text" id="username" required placeholder="admin">
+          </label>
+          <label>
+            <span>Password</span>
+            <input type="password" id="password" required placeholder="password123">
+          </label>
+          <div style="margin-top:.6rem;display:flex;gap:.6rem">
+            <button type="submit" class="btn btn-primary">Masuk</button>
+            <a href="index.html" class="btn btn-outline">Kembali</a>
+          </div>
+          <p id="loginMsg" style="margin-top:.6rem;color:crimson"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/auth.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('loginForm');
+      const msg = document.getElementById('loginMsg');
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const u = document.getElementById('username').value.trim();
+        const p = document.getElementById('password').value.trim();
+        // demo credentials: admin / password123
+        const ok = window.NASAAuth?.login(u, p);
+        if (ok) {
+          // redirect to admin
+          window.location.href = 'admin.html';
+        } else {
+          msg.textContent = 'Username atau password salah (demo: admin / password123)';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

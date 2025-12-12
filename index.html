@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NASA • Natural Nusantara — Toko Online</title>
+  <meta name="description" content="Toko online produk NASA (Natural Nusantara). Kesehatan, pertanian, kecantikan, herbal.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="NASA - Natural Nusantara logo" class="logo">
+        <span class="brand-name">NASA</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <ul class="nav-list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a id="adminLink" href="admin.html" class="nav-link" style="display:none">Admin</a></li>
+        <li><a id="loginLink" href="login.html" class="nav-link">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME / HERO -->
+    <section id="home" class="hero section">
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <h1>Produk NASA untuk Kesehatan & Pertanian Anda</h1>
+          <p class="lead">Solusi herbal alami dari Natural Nusantara — berkualitas, aman, dan ramah lingkungan.</p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">Belanja Sekarang</a>
+            <a href="#contact" class="btn btn-outline">Hubungi Kami</a>
+          </div>
+        </div>
+        <div class="hero-media reveal">
+          <img src="assets/banner.svg" alt="Banner produk NASA" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2>Tentang NASA (Natural Nusantara)</h2>
+          <p>Natural Nusantara (NASA) menyediakan rangkaian produk alami untuk kesehatan, pertanian, kecantikan, dan kebutuhan herbal lainnya. Dibuat dari bahan-bahan pilihan, teruji, dan ramah lingkungan.</p>
+          <h3>Manfaat Produk</h3>
+          <ul>
+            <li>Meningkatkan kesehatan keluarga</li>
+            <li>Mendukung produktivitas pertanian</li>
+            <li>Perawatan kecantikan natural</li>
+          </ul>
+        </div>
+        <div class="about-vision reveal">
+          <h3>Visi</h3>
+          <p>Menjadi solusi herbal terpercaya yang memberdayakan masyarakat menuju kehidupan yang lebih sehat dan sejahtera.</p>
+          <h3>Misi</h3>
+          <ol>
+            <li>Menyediakan produk berkualitas tinggi dan terjangkau.</li>
+            <li>Melakukan edukasi penggunaan produk ramah lingkungan.</li>
+            <li>Mendukung petani lokal dan praktik pertanian berkelanjutan.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS (Keunggulan) -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="section-title reveal">Keunggulan Produk NASA</h2>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <img src="assets/product1.svg" alt="" class="icon">
+            <h4>Kesehatan</h4>
+            <p>Produk herbal untuk mendukung daya tahan tubuh dan kesehatan sehari-hari.</p>
+          </div>
+          <div class="skill-card reveal">
+            <img src="assets/product2.svg" alt="" class="icon">
+            <h4>Pertanian</h4>
+            <p>Pupuk & solusi organik untuk meningkatkan hasil panen dan kualitas tanah.</p>
+          </div>
+          <div class="skill-card reveal">
+            <img src="assets/product3.svg" alt="" class="icon">
+            <h4>Kecantikan</h4>
+            <p>Perawatan kulit alami yang lembut dan efektif.</p>
+          </div>
+          <div class="skill-card reveal">
+            <img src="assets/product4.svg" alt="" class="icon">
+            <h4>Herbal</h4>
+            <p>Ekstrak dan suplemen herbal tradisional yang diolah modern.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO / CATALOG -->
+    <section id="portfolio" class="section portfolio">
+      <div class="container">
+        <h2 class="section-title reveal">Katalog Produk</h2>
+        <div class="products-grid">
+          <!-- Product Card 1 -->
+          <article class="product-card reveal">
+            <img src="assets/product1.svg" alt="Produk A" class="product-img">
+            <div class="product-body">
+              <h3>Produk A • Suplemen Herbal</h3>
+              <p>Ekstrak herbal murni untuk daya tahan tubuh. 100% bahan alami.</p>
+              <div class="product-actions">
+                <span class="price">Rp 85.000</span>
+                <button class="btn btn-primary btn-buy" data-product="Produk A • Suplemen Herbal">Beli</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 2 -->
+          <article class="product-card reveal">
+            <img src="assets/product2.svg" alt="Produk B" class="product-img">
+            <div class="product-body">
+              <h3>Produk B • Pupuk Organik</h3>
+              <p>Pupuk organik untuk hasil panen maksimal dan tanah sehat.</p>
+              <div class="product-actions">
+                <span class="price">Rp 60.000</span>
+                <button class="btn btn-primary btn-buy" data-product="Produk B • Pupuk Organik">Beli</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 3 -->
+          <article class="product-card reveal">
+            <img src="assets/product3.svg" alt="Produk C" class="product-img">
+            <div class="product-body">
+              <h3>Produk C • Masker Wajah Alami</h3>
+              <p>Perawatan kulit berbasis bahan alami, cocok untuk semua jenis kulit.</p>
+              <div class="product-actions">
+                <span class="price">Rp 45.000</span>
+                <button class="btn btn-primary btn-buy" data-product="Produk C • Masker Wajah Alami">Beli</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 4 -->
+          <article class="product-card reveal">
+            <img src="assets/product4.svg" alt="Produk D" class="product-img">
+            <div class="product-body">
+              <h3>Produk D • Ekstrak Herbal</h3>
+              <p>Ekstrak herbal tradisional untuk perawatan harian.</p>
+              <div class="product-actions">
+                <span class="price">Rp 75.000</span>
+                <button class="btn btn-primary btn-buy" data-product="Produk D • Ekstrak Herbal">Beli</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-form-card reveal">
+          <h2>Hubungi Kami</h2>
+          <p>Isi form untuk pemesanan atau pertanyaan. Kami akan menghubungi Anda secepatnya.</p>
+          <form id="contactForm" class="contact-form" action="#" method="post">
+            <input type="hidden" id="productInterest" name="productInterest" value="">
+            <label>
+              <span>Nama</span>
+              <input type="text" id="name" name="name" required placeholder="Nama Anda">
+            </label>
+            <label>
+              <span>Email / Telepon</span>
+              <input type="text" id="contactInfo" name="contactInfo" required placeholder="Email atau nomor telepon">
+            </label>
+            <label>
+              <span>Pesan</span>
+              <textarea id="message" name="message" rows="4" placeholder="Pesan / alamat pengiriman"></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Kirim</button>
+              <button type="reset" class="btn btn-outline">Reset</button>
+            </div>
+            <p id="formMsg" class="form-msg" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="contact-info reveal">
+          <h3>Lokasi</h3>
+          <p>Jl. Contoh No. 123, Kota Contoh — Representatif office & gudang distribusi.</p>
+          <div class="map-wrap">
+            <!-- Static embed; ganti src jika ingin lokasi spesifik -->
+            <iframe title="Lokasi NASA" src="https://www.google.com/maps?q=Jakarta&output=embed" loading="lazy"></iframe>
+          </div>
+
+          <h3>Info Kontak</h3>
+          <p>Email: info@naturalnusantara.id</p>
+          <p>Telepon/WA: +62 812 3456 7890</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> NASA • Natural Nusantara — All rights reserved.</p>
+      <p class="small">Design: modern • responsive • minimal</p>
+    </div>
+  </footer>
+
+  <script src="js/auth.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
