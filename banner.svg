@@ -1,0 +1,20 @@
+<!-- Banner placeholder -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#eafef0"/>
+      <stop offset="1" stop-color="#e0fff7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#g)"/>
+  <g transform="translate(80,80)">
+    <rect x="0" y="0" width="440" height="440" rx="28" fill="#f6fff9" stroke="#dff8e8" />
+    <text x="220" y="220" font-size="36" font-family="Poppins, sans-serif" text-anchor="middle" fill="#0b7a44">Produk NASA</text>
+    <text x="220" y="260" font-size="18" font-family="Poppins, sans-serif" text-anchor="middle" fill="#2d6b4a">Solusi alami untuk kesehatan & pertanian</text>
+  </g>
+  <g transform="translate(560,120)">
+    <circle cx="160" cy="80" r="80" fill="#0f9d58" opacity="0.12"/>
+    <rect x="30" y="30" width="300" height="220" rx="18" fill="#ffffff" stroke="#e8f8ee"/>
+    <text x="180" y="140" font-size="20" font-family="Poppins, sans-serif" text-anchor="middle" fill="#0b7a44">Belanja Sekarang</text>
+  </g>
+</svg>

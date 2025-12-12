@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect fill="#f7fff8" width="100%" height="100%"/>
+  <g transform="translate(60,40)">
+    <rect width="240" height="200" rx="18" fill="#f0fff4"/>
+    <path d="M40 160c40-80 160-80 200 0" fill="#3fbf7f" opacity="0.9"/>
+    <text x="120" y="190" font-family="Poppins" font-size="16" fill="#0b7a44" text-anchor="middle">Pupuk Organik</text>
+  </g>
+</svg>

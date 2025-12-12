@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect fill="#f8fff9" width="100%" height="100%"/>
+  <g transform="translate(80,80)">
+    <rect width="200" height="200" rx="20" fill="#ffffff" stroke="#e9f7ee"/>
+    <ellipse cx="100" cy="90" rx="48" ry="28" fill="#3fbf7f"/>
+    <text x="100" y="180" font-family="Poppins" font-size="16" fill="#0b7a44" text-anchor="middle">Masker Wajah</text>
+  </g>
+</svg>

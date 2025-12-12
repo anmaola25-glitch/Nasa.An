@@ -1,0 +1,7 @@
+<!-- Simple logo placeholder (SVG) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="20" fill="#e8fff1"/>
+  <circle cx="36" cy="36" r="18" fill="#0f9d58"/>
+  <path d="M60 30c10 0 26 6 26 22s-16 22-26 22-26-6-26-22 16-22 26-22z" fill="#3fbf7f" opacity="0.95"/>
+  <text x="60" y="98" font-family="Poppins, sans-serif" font-size="14" font-weight="700" fill="#0b7a44" text-anchor="middle">NASA</text>
+</svg>
